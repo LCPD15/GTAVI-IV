@@ -2,6 +2,8 @@
 
 [中文](#zh) · [手动安装](#install-zh) · [English](#en) · [Manual installation](#install-en) · [实机画廊 / Gallery](#gallery)
 
+[给 AI 助手的安装与使用说明](AI-INSTALL.md#zh) · [Installation and usage for AI assistants](AI-INSTALL.md#en)
+
 ![跨海桥与海岸天际线 / The crossing and the coastal skyline](docs/images/crossing.png)
 
 **by.LCPD拉灯/LCPD15** · [LCPD15/GTAVI-IV](https://github.com/LCPD15/GTAVI-IV)
@@ -26,16 +28,19 @@ GTAVI-IV 是一个面向《GTA VI》的非官方自由城地图模组。沿海�
 <a id="install-zh"></a>
 ### 手动安装模组
 
-以下步骤适用于已取得完整双岛测试包的玩家。
+**启动器兼容性**　我们只在 **Vodka** 上实测过本模组。其他启动器如果支持相同的插件、地图资源加载和场景初始化流程，理论上也能使用，但我们尚未测试。
+
+以下步骤适用于已取得完整双岛测试包的玩家。需要 AI 协助时，把[安装与使用说明](AI-INSTALL.md#zh)和完整包的位置一起发给它。
 
 1. 退出游戏，备份存档和已有的模组。将完整测试包解压到独立目录，保留原有文件夹结构和地图文件的硬链接。
 2. 打开测试包内的 `player/mods/`，按下表核对模组文件。地图、插件和配套配置应来自同一版本。只复制插件或把三组地图文件混到同一目录会导致加载失败。
-3. 进入单人模式后，让角色下车站稳。等左下角显示 **自由城 · 加载完毕** 再上路。如果已经在自由城，可以沿北岸街道找到桥头，反向过桥。
+3. 通过完整包配套的模组入口进入单人模式后，让角色下车站稳。等左下角显示 **自由城 · 加载完毕** 再上路。如果已经在自由城，可以沿北岸街道找到桥头，反向过桥。
 
 | 相对于 `player/mods/` 的位置 | 内容 |
 | --- | --- |
 | `FirstHomeMount.asi` | 加载地图、碰撞、街具与人车路网 |
-| `Bounce16.asi`、`HourKeys.asi`、`NikoCycle.asi` | 调节间接光、调整时间、切换角色外观 |
+| `Bounce16.asi`、`HourKeys.asi` | 调节间接光、调整游戏时间 |
+| `NikoCycle.asi` | 切换游戏中 Niko 的两套服装，也可切回原主角 |
 | `loose/fhtest/stream/` | 237 个双岛地图区块 |
 | `loose/city17/stream/` | 2 个信号灯组件 |
 | `loose/city19/stream/` | 3 个桥段和 14 组远景灯光 |
@@ -46,7 +51,9 @@ GTAVI-IV 是一个面向《GTA VI》的非官方自由城地图模组。沿海�
 | --- | --- |
 | `+` / `−` | 游戏时间前进 / 后退一小时 |
 | `8` / `9` | 降低 / 提高自由城的间接光强度 |
-| `*` | 在两套外观和原主角之间切换 |
+| `*` | 依次切换为 Niko 的第一套服装 → Niko 的第二套服装 → 原主角 |
+
+**Niko 换装**　下车站稳，关闭菜单后按数字小键盘 `*`。第一套是运动夹克、Polo 衫和工装裤，第二套是短款飞行夹克、高领衫和牛仔裤。每次切换完成后再按下一次。
 
 ### 测试状态
 
@@ -85,16 +92,19 @@ The current build covers districts on two islands. Vehicles and pedestrians stre
 <a id="install-en"></a>
 ### Manual mod installation
 
-These steps apply to players who already have the complete two-island test build.
+**Launcher compatibility**　We tested this mod only with **Vodka**. Other launchers may work in principle if they support the same plugins, map streaming and scene initialization. We have not tested them.
+
+These steps apply to players who already have the complete two-island test build. For AI-assisted setup, share the [installation and usage guide](AI-INSTALL.md#en) and the location of your complete build with your assistant.
 
 1. Quit the game and back up your saves and existing mods. Extract the complete build to a separate folder, preserving the folder structure and map file hard links.
 2. Open `player/mods/` in the test build and check the files against the table below. Use the map, plugins and configuration from the same build. Keep the three stream folders separate. The plugins alone cannot load the city.
-3. Enter single-player and stand still on foot. Wait for **自由城 · 加载完毕** (Liberty City loaded) in the lower left before driving. If you arrive in Liberty City, follow the northern waterfront to cross back to the original coast.
+3. Use the complete build’s mod entry point to enter single-player. Stand still on foot. Wait for **自由城 · 加载完毕** (Liberty City loaded) in the lower left before driving. If you arrive in Liberty City, follow the northern waterfront to cross back to the original coast.
 
 | Path under `player/mods/` | Contents |
 | --- | --- |
 | `FirstHomeMount.asi` | Map, collision, street furniture, traffic and pedestrian routes |
-| `Bounce16.asi`, `HourKeys.asi`, `NikoCycle.asi` | Indirect lighting, time and character controls |
+| `Bounce16.asi`, `HourKeys.asi` | Indirect lighting and time controls |
+| `NikoCycle.asi` | Switch between Niko’s two in-game outfits and return to the original protagonist |
 | `loose/fhtest/stream/` | 237 map chunks across both islands |
 | `loose/city17/stream/` | 2 traffic signal components |
 | `loose/city19/stream/` | 3 bridge sections and 14 groups of distant lights |
@@ -105,7 +115,9 @@ These steps apply to players who already have the complete two-island test build
 | --- | --- |
 | `+` / `−` | Move the clock forward / back one hour |
 | `8` / `9` | Decrease / increase indirect lighting in Liberty City |
-| `*` | Cycle between two outfits and the original player character |
+| `*` | Niko in outfit A → Niko in outfit B → original protagonist |
+
+**Niko’s outfits**　Stand still on foot, close any menus and press `*` on the numeric keypad. Outfit A pairs a track jacket and polo shirt with cargo pants. Outfit B pairs a bomber jacket and turtleneck with jeans. Wait for each change to finish before pressing the key again.
 
 ### Testing notes
 
