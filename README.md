@@ -67,12 +67,12 @@ GTAVI-IV 是一个面向《GTA VI》的非官方自由城地图模组。沿海�
 | 海岸入口 · Coastal approach | 海峡主跨 · Main span |
 | --- | --- |
 | ![自由城方向的路牌 / The turnoff for Liberty City](docs/images/approach.png) | ![从车道看向主塔 / The pylons from the road](docs/images/on-deck.png) |
-| **午后街景 · Afternoon traffic** | **入夜后 · After dark** |
-| ![街口的行人与车辆 / Pedestrians and vehicles at street level](docs/images/street.png) | ![夜间的车灯与广告牌 / Headlights and billboards](docs/images/after-dark.png) |
+| **午后街景 · Afternoon traffic** | **唐人街 · Chinatown** |
+| ![街口的行人与车辆 / Pedestrians and vehicles at street level](docs/images/street.png) | ![唐人街路口的彩旗与店招 / Bunting and storefronts in Chinatown](docs/images/chinatown.png) |
 | **海湾窗光 · Across the bay** | **夜间返程 · Return crossing** |
 | ![对岸的窗光与悬索桥 / Illuminated towers along the waterfront](docs/images/skyline.png) | ![返回原海岸的车流 / Traffic heading back to the coast](docs/images/return.png) |
 
-![夜幕下的时代广场 / Star Junction after dark](docs/images/star-junction.png)
+![阴云下的时代广场与红色跑车 / A red sports car in Star Junction under storm clouds](docs/images/star-junction.png)
 
 <sub>开发中版本的游戏内截图。画面可能随版本更新。 / In-game captures from development builds. Details may change.</sub>
 
