@@ -17,6 +17,8 @@
 
 ### 安装与实机验证
 
+**建筑投影检查**　使用 Vodka 时，保留光追太阳阴影的游戏默认值，避免调到高于 `Low` 的档位。若白天建筑没有投影，按 `F10` 将 **Ray-traced sun shadows** 恢复为 `Default`，再将普通 **Sun shadow quality** 换一档并调回，保持同一视角复查。
+
 1. 在支持硬链接的磁盘上解压完整包，保留目录结构和地图硬链接。定位包内的 `player/mods/`，对照[文件清单](#files)逐项核对。使用同一版本的配套配置。只有插件或地图文件时，无法完成场景初始化。
 2. 使用完整包提供的模组入口进入单人模式。若玩家只授权安装，就在文件核对后停下，并将实机验证标为待测。
 3. 保持角色步行站稳。等左下角出现 **自由城 · 加载完毕**。若未出现，检查本次运行的 `FirstHomeMount.log`，参照[日志示例](#logs)定位加载停在哪一步。不要使用上一局的成功记录判断本局。
@@ -69,6 +71,8 @@ These excerpts from a successful session help diagnose loading. Verify gameplay 
 3. Confirm that the game is closed. Record the destination and any matching files already there. Back up saves and any files that may be replaced. Prefer a separate folder and preserve the original game and other mods.
 
 ### Install and verify
+
+**Building shadows**　In Vodka, keep ray-traced sun shadows at the game default and avoid levels above `Low`. If buildings cast no shadows in daylight, open `F10`, set **Ray-traced sun shadows** to `Default`, then change **Sun shadow quality** by one step and back. Check again from the same viewpoint.
 
 1. Extract the complete build to a volume that supports hard links. Preserve the directory structure and map hard links. Find `player/mods/` and use the [file checklist](#files). Keep the matching configuration. Plugins or map assets alone cannot initialize the scene.
 2. Use the mod entry point supplied with the complete build to enter single-player. If the player authorized installation only, stop after checking the files and mark gameplay as untested.

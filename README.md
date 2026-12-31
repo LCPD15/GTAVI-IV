@@ -57,6 +57,8 @@ GTAVI-IV 是一个面向《GTA VI》的非官方自由城地图模组。沿海�
 
 ### 测试状态
 
+**建筑没有投影？** 在 Vodka 中，按 `F10` 将 **Ray-traced sun shadows（光追太阳阴影）** 调到高于 `Low` 的档位，可能会让自由城建筑的投影消失。建议保留 `Default`（游戏原值），或调回 `Low`。只改这一项，画面可能不会立即刷新。再把普通 **Sun shadow quality（太阳阴影质量）** 切换到另一档，等画面刷新后调回原来的画质。
+
 快速驶入新街区时，集中补车和加载行人可能引起掉帧。桥上车流由模组管理，原地图的导航可能不会规划这条跨海路线。远处灯光的实际可见距离受天气、楼宇遮挡和视角影响。
 
 如果遇到问题，请在 [Issues](https://github.com/LCPD15/GTAVI-IV/issues) 里附上模组版本、位置、行驶方向、游戏内时间和复现步骤。两张相同位置、不同视角的截图尤其有助于定位闪烁。分享日志前请去掉个人路径和账号信息。
@@ -120,6 +122,8 @@ These steps apply to players who already have the complete two-island test build
 **Niko’s outfits**　Stand still on foot, close any menus and press `*` on the numeric keypad. Outfit A pairs a track jacket and polo shirt with cargo pants. Outfit B pairs a bomber jacket and turtleneck with jeans. Wait for each change to finish before pressing the key again.
 
 ### Testing notes
+
+**Missing building shadows?** In Vodka, setting **Ray-traced sun shadows** above `Low` in the `F10` menu can make Liberty City buildings stop casting shadows. Leave it at `Default` (the game setting) or switch back to `Low`. The change may take effect only after a refresh. Switch **Sun shadow quality** to a different level, wait for the shadows to update, then restore your preferred quality.
 
 Entering a district at speed can cause frame drops while vehicles and pedestrians load. The mod manages bridge traffic and the original GPS may miss the new crossing. Visibility at night depends on weather, intervening buildings and camera angle.
 
