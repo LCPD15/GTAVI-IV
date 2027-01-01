@@ -76,6 +76,8 @@ GTAVI-IV 是一个面向《GTA VI》的非官方自由城地图模组。沿海�
 
 ![阴云下的时代广场与红色跑车 / A red sports car in Star Junction under storm clouds](docs/images/star-junction.png)
 
+![夜幕下的自由城天际线、滨水道路与悬索桥 / The Liberty City skyline, waterfront roads and suspension bridge at night](docs/images/liberty-city-at-night.png)
+
 <sub>开发中版本的游戏内截图。画面可能随版本更新。 / In-game captures from development builds. Details may change.</sub>
 
 <a id="en"></a>
