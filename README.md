@@ -1,16 +1,35 @@
 # GTAVI-IV · 自由城 / Liberty City
 
+![VI:IV · 自由城地图模组 / Liberty City Map Mod](docs/images/vi-iv-logo.png)
+
+**by.LCPD拉灯/LCPD15** · [LCPD15/GTAVI-IV](https://github.com/LCPD15/GTAVI-IV)
+
 [中文](#zh) · [手动安装](#install-zh) · [English](#en) · [Manual installation](#install-en) · [实机画廊 / Gallery](#gallery)
 
 [给 AI 助手的安装与使用说明](AI-INSTALL.md#zh) · [Installation and usage for AI assistants](AI-INSTALL.md#en)
 
+> 本仓库提供模组说明、标志和实机截图，暂无可安装的地图包。
+>
+> This repository contains the guide, logo and in-game screenshots. No playable build is included.
+
+<a id="gallery"></a>
+## 实机画廊 / Gallery
+
+![夜幕下的自由城天际线、滨水道路与悬索桥 / The Liberty City skyline, waterfront roads and suspension bridge at night](docs/images/liberty-city-at-night.png)
+
 ![跨海桥与海岸天际线 / The crossing and the coastal skyline](docs/images/crossing.png)
 
-**by.LCPD拉灯/LCPD15** · [LCPD15/GTAVI-IV](https://github.com/LCPD15/GTAVI-IV)
+![阴云下的时代广场与红色跑车 / A red sports car in Star Junction under storm clouds](docs/images/star-junction.png)
 
-> 本仓库仅含说明和实机截图，暂无可安装的地图包。
->
-> This repository contains the guide and in-game screenshots only. No playable build is included.
+| 海岸入口 · Coastal approach | 海峡主跨 · Main span |
+| --- | --- |
+| ![自由城方向的路牌 / The turnoff for Liberty City](docs/images/approach.png) | ![从车道看向主塔 / The pylons from the road](docs/images/on-deck.png) |
+| **午后街景 · Afternoon traffic** | **唐人街 · Chinatown** |
+| ![街口的行人与车辆 / Pedestrians and vehicles at street level](docs/images/street.png) | ![唐人街路口的彩旗与店招 / Bunting and storefronts in Chinatown](docs/images/chinatown.png) |
+| **海湾窗光 · Across the bay** | **夜间返程 · Return crossing** |
+| ![对岸的窗光与悬索桥 / Illuminated towers along the waterfront](docs/images/skyline.png) | ![返回原海岸的车流 / Traffic heading back to the coast](docs/images/return.png) |
+
+<sub>开发中版本的游戏内截图。画面可能随版本更新。 / In-game captures from development builds. Details may change.</sub>
 
 <a id="zh"></a>
 ## 中文
@@ -62,23 +81,6 @@ GTAVI-IV 是一个面向《GTA VI》的非官方自由城地图模组。沿海�
 快速驶入新街区时，集中补车和加载行人可能引起掉帧。桥上车流由模组管理，原地图的导航可能不会规划这条跨海路线。远处灯光的实际可见距离受天气、楼宇遮挡和视角影响。
 
 如果遇到问题，请在 [Issues](https://github.com/LCPD15/GTAVI-IV/issues) 里附上模组版本、位置、行驶方向、游戏内时间和复现步骤。两张相同位置、不同视角的截图尤其有助于定位闪烁。分享日志前请去掉个人路径和账号信息。
-
-<a id="gallery"></a>
-## 实机画廊 / Gallery
-
-| 海岸入口 · Coastal approach | 海峡主跨 · Main span |
-| --- | --- |
-| ![自由城方向的路牌 / The turnoff for Liberty City](docs/images/approach.png) | ![从车道看向主塔 / The pylons from the road](docs/images/on-deck.png) |
-| **午后街景 · Afternoon traffic** | **唐人街 · Chinatown** |
-| ![街口的行人与车辆 / Pedestrians and vehicles at street level](docs/images/street.png) | ![唐人街路口的彩旗与店招 / Bunting and storefronts in Chinatown](docs/images/chinatown.png) |
-| **海湾窗光 · Across the bay** | **夜间返程 · Return crossing** |
-| ![对岸的窗光与悬索桥 / Illuminated towers along the waterfront](docs/images/skyline.png) | ![返回原海岸的车流 / Traffic heading back to the coast](docs/images/return.png) |
-
-![阴云下的时代广场与红色跑车 / A red sports car in Star Junction under storm clouds](docs/images/star-junction.png)
-
-![夜幕下的自由城天际线、滨水道路与悬索桥 / The Liberty City skyline, waterfront roads and suspension bridge at night](docs/images/liberty-city-at-night.png)
-
-<sub>开发中版本的游戏内截图。画面可能随版本更新。 / In-game captures from development builds. Details may change.</sub>
 
 <a id="en"></a>
 ## English
