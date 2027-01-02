@@ -34,6 +34,10 @@
 
 GTAVI-IV 是一个面向《GTA VI》的非官方自由城地图模组。沿海岸公路驶上双塔斜拉桥，就能一路开进自由城。从海面上看见的第一排高楼，到高架桥下排队等红灯的汽车，都在同一个可驾驶的世界里。
 
+我花了两周多把《GTA IV》的自由城地图移植到《GTA VI》，还建了一座连接两座城市的跨海大桥。我用六代里已有的自由城素材替换了部分模型和贴图，用六代原生物件替换了一批街边设施。模组负责调度行人和车辆。我也补了部分室内场景，调整了夜间灯光。
+
+**测试进度**　我还没跑完全图，预计仍有不少 Bug。欢迎在 [Issues](https://github.com/LCPD15/GTAVI-IV/issues) 留下出问题的地点和复现步骤，也欢迎提交修复。
+
 ### 从海岸到时代广场
 
 1. 在原地图的海岸公路上找通往 **Liberty City** 的岔路。使用坐标工具时，可以把 `-544, -3016` 当作桥头附近的参考点。
@@ -84,6 +88,10 @@ GTAVI-IV 是一个面向《GTA VI》的非官方自由城地图模组。沿海�
 ## English
 
 GTAVI-IV is an unofficial map mod for GTA VI that connects the original coastline to Liberty City. Drive across the bay, follow the waterfront into town and head south toward Star Junction. The skyline across the water and the traffic waiting under the elevated tracks are part of the same drive.
+
+I spent a little over two weeks porting Liberty City from GTA IV to GTA VI and building a bridge between the two cities. I replaced some models and textures with Liberty City assets found in GTA VI, swapped in native street props and added mod-controlled pedestrians and traffic. I also worked on a few interiors and the city’s nighttime lighting.
+
+**Testing is ongoing.** I haven’t covered the whole map yet, so there are likely still plenty of bugs. Please [report issues](https://github.com/LCPD15/GTAVI-IV/issues) with the location and steps to reproduce them. Fixes are welcome too.
 
 ### Take the crossing
 
