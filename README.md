@@ -1,10 +1,10 @@
 # GTAVI-IV · 自由城 / Liberty City
 
-![VI:IV · 自由城地图模组 / Liberty City Map Mod](docs/images/vi-iv-logo.png)
+![VI:IV · 重返自由城，海湾夜景、幸福女神像和 Niko / Return to Liberty City, with the bay, the Statue of Happiness and Niko](docs/images/vi-iv-cover.jpg)
 
-**by.LCPD拉灯/LCPD15** · [LCPD15/GTAVI-IV](https://github.com/LCPD15/GTAVI-IV)
+**by.LCPD拉灯/LCPD15** · [LCPD15/GTAVI-IV](https://github.com/LCPD15/GTAVI-IV) · [VI:IV 标志 / Logo](docs/images/vi-iv-logo.png)
 
-[中文](#zh) · [手动安装](#install-zh) · [English](#en) · [Manual installation](#install-en) · [实机画廊 / Gallery](#gallery)
+[实机画廊 / Gallery](#gallery) · [中文](#zh) · [手动安装](#install-zh) · [English](#en) · [Manual installation](#install-en)
 
 [给 AI 助手的安装与使用说明](AI-INSTALL.md#zh) · [Installation and usage for AI assistants](AI-INSTALL.md#en)
 
@@ -15,21 +15,19 @@
 <a id="gallery"></a>
 ## 实机画廊 / Gallery
 
-![夜幕下的自由城天际线、滨水道路与悬索桥 / The Liberty City skyline, waterfront roads and suspension bridge at night](docs/images/liberty-city-at-night.png)
+![自由城的高楼与悬索桥，海湾对岸是罪恶都市的灯光 / Liberty City’s illuminated towers and suspension bridge with Vice City across the bay](docs/images/two-skylines.jpg)
 
-![跨海桥与海岸天际线 / The crossing and the coastal skyline](docs/images/crossing.png)
+**隔海相望 · Two skylines**　近处是自由城，远处是罪恶都市。 / Liberty City in the foreground, Vice City across the bay.
 
-![阴云下的时代广场与红色跑车 / A red sports car in Star Junction under storm clouds](docs/images/star-junction.png)
+| 跨海大桥 · The crossing | 幸福岛上空 · Clouds over Happiness Island |
+| :--- | :--- |
+| ![车辆驶过蓝绿色海面上的双塔斜拉桥 / Traffic on the cable-stayed bridge above turquoise water](docs/images/coastal-bridge.jpg) | ![逆光下的幸福女神像与层层积云 / Sunlit clouds behind the Statue of Happiness](docs/images/happiness-island.jpg) |
+| **过山车下 · The Screamer** | **高架列车 · The elevated train** |
+| ![蓝色敞篷车身映出过山车的白色钢架，路面上落着斜影 / White coaster beams reflected in a blue convertible as it crosses the shadows](docs/images/screamer.jpg) | ![夕阳照在弯曲的铁轨和银色车厢上 / Sunset glints on the curving rails and silver train](docs/images/broker-rails.jpg) |
+| **日落时分 · Broker Bridge** | **华灯初上 · Star Junction** |
+| ![桥塔下的 Niko 和人行道上拉长的影子 / Niko walks through long shadows beneath the bridge towers](docs/images/broker-bridge.jpg) | ![时代广场的霓虹灯与湿路面上的车灯反光 / Neon signs and headlights reflected on the wet street at Star Junction](docs/images/star-junction-night.jpg) |
 
-| 海岸入口 · Coastal approach | 海峡主跨 · Main span |
-| --- | --- |
-| ![自由城方向的路牌 / The turnoff for Liberty City](docs/images/approach.png) | ![从车道看向主塔 / The pylons from the road](docs/images/on-deck.png) |
-| **午后街景 · Afternoon traffic** | **唐人街 · Chinatown** |
-| ![街口的行人与车辆 / Pedestrians and vehicles at street level](docs/images/street.png) | ![唐人街路口的彩旗与店招 / Bunting and storefronts in Chinatown](docs/images/chinatown.png) |
-| **海湾窗光 · Across the bay** | **夜间返程 · Return crossing** |
-| ![对岸的窗光与悬索桥 / Illuminated towers along the waterfront](docs/images/skyline.png) | ![返回原海岸的车流 / Traffic heading back to the coast](docs/images/return.png) |
-
-<sub>开发中版本的游戏内截图。画面可能随版本更新。 / In-game captures from development builds. Details may change.</sub>
+<sub>以上实机画面来自开发版录屏，已将 HDR 转为 SDR 以便网页显示。点击图片可查看大图。 / In-game frames from a development build, converted from HDR to SDR for the web. Open an image for a closer look.</sub>
 
 <a id="zh"></a>
 ## 中文
